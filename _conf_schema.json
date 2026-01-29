@@ -1,0 +1,39 @@
+{
+  "default_name": {
+    "description": "解除夺舍后的默认名称",
+    "type": "string",
+    "default": "2r.hk"
+  },
+  "default_avatar_qq": {
+    "description": "解除夺舍后的默认头像 QQ",
+    "type": "int",
+    "default": 9892214
+  },
+  "ignored_users": {
+    "description": "忽略的用户 ID 列表（例如另一个机器人的 QQ 号）",
+    "type": "list",
+    "hint": "示例: [1234567, 8901234]"
+  },
+  "auto_reply_enabled": {
+    "description": "被 @ 时是否自动回复",
+    "type": "bool",
+    "default": true
+  },
+  "auto_reply_text": {
+    "description": "被 @ 时的随机自动回复内容列表",
+    "type": "list",
+    "hint": "每行一个中二语录",
+    "default": [
+      "此间的灵魂已被封印，莫要惊扰了这场禁忌的仪式。",
+      "凡人，你竟敢直视深渊？现在的我，可不是你认识的那个人。",
+      "「警告：识海已被高维意志接管，正在进行数据同步，拒绝非必要交互。」",
+      "这具躯壳的灵魂正在沉睡，在黎明到来前，退下吧。",
+      "因果的红线已经紊乱，此时的触碰只会招致灾厄。"
+    ]
+  },
+  "at_target_on_repeat": {
+    "description": "复读时是否 @ 被夺舍的人",
+    "type": "bool",
+    "default": false
+  }
+}

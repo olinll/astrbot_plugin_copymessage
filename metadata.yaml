@@ -1,0 +1,5 @@
+name: astrbot_plugin_copymessage
+desc: 夺舍 QQ 群友：修改头像、昵称、群名片，并复读其消息。支持指定对象。
+version: v1.5.0
+author: 顾拾柒
+repo: https://github.com/olinll/astrbot_plugin_copymessage
